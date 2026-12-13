@@ -1,0 +1,10 @@
+# Google Colab already ships most of these; `pip install -r requirements.txt` only adds what is missing.
+torch>=2.1
+torchvision>=0.16
+timm>=0.9.16
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib>=3.7
+tqdm
